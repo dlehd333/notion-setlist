@@ -80,7 +80,7 @@ async function loadData() {
     aggregatedSongList = Array.from(songMap.values());
 
     applySortAndRender();
-    detectDuplicatesAndTypos(aggregatedSongList);
+    //detectDuplicatesAndTypos(aggregatedSongList);
 
   } catch (error) {
     console.error('데이터 로딩 오류:', error);
