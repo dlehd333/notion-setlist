@@ -203,12 +203,11 @@ function renderMainList(list) {
     const tr = document.createElement('tr');
     tr.innerHTML = `
       <td>${entry.song}</td>
-      <td>${entry.count}회</td>
       <td>${entry.latestDate}</td>
     `;
     tbody.appendChild(tr);
   });
 }
-
+//      <td>${entry.count}회</td>
 // 초기 로딩
 loadData();
