@@ -1,6 +1,6 @@
 let rawSetlists = [];
 let aggregatedSongList = [];
-let currentSortMode = 'count';
+let currentSortMode = 'date';
 
 // 문자열 정규화 (비교용)
 function normalizeTitle(title) {
